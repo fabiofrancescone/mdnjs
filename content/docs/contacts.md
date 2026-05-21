@@ -1,0 +1,397 @@
+# Working with Contacts
+
+> ![image](/img/contacts.png){.align-center width="100.0%"}
+
+Managing your contacts is essential for staying connected and organized.
+In this section, we will guide you through the features and
+functionalities of the Contacts module in our webmail platform. Whether
+you are keeping track of personal connections, professional networks, or
+client relationships, makes it easy to store, organize, and access your
+contacts effortlessly.
+
+## Accessing Your Contact Book
+
+In your contacts section, you will find two primary address books:
+
+-   **Contacts**: This address book contains individuals you have added
+    manually, representing your existing connections.
+-   **Emailed Contacts**: This address book contains individuals with
+    whom you have correspondence via email.
+
+To access your existing **Contacts list**:
+
+1.  From the left sidebar click on the **Contacts** section.
+2.  In the Navigation Panel, click on the **Contacts** address book.
+
+Once selected, you will be presented with a list of all your contacts.
+Initially, this section might appear empty if you have not added any
+contacts yet. However, you can easily add contacts at any time in the
+future to populate this list.
+
+To access emailed contacts:
+
+1.  From the left sidebar click on the **Contacts** section.
+2.  In the Navigation Panel, click on the **Emailed Contacts** address
+    book.
+
+Once selected, you will be presented with a list of all addresses with
+whom you have corresponded via email. Initially, this section might
+appear empty if you have not had any correspondence yet.
+
+## Adding a New Contact
+
+To add a new contact to your contact list:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  Click on the **NEW** button located on the top bar. A new board will
+    appear.
+3.  Enter the contact's information.
+4.  Under the **Destination address book section**, choose the address
+    book where you want the contact to be saved.
+5.  Click the **SAVE** button in the top right corner of the board.
+
+> ![image](/img/add-contact.png){.align-center width="100.0%"}
+
+## Editing a Contact
+
+To edit an existing contact:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, select the address book that contains the
+    contact you wish to edit.
+3.  Locate and click on the contact you wish to edit from the main
+    panel.
+4.  Enter the contact's information.
+5.  Click the **EDIT** button in the top right corner of the main panel.
+6.  Edit the information and click the **SAVE** button.
+
+## Assigning a Tag to a Contact
+
+To assign a tag to an existing contact:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, select the address book that contains the
+    contact you wish to edit.
+3.  Locate and right-click on the contact you wish to edit from the main
+    panel.
+4.  Choose the tag you wish to assign to the contact from the drop-down
+    menu.
+
+## Deleting a Contact
+
+To delete an existing contact:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, select the address book that contains the
+    contact you wish to edit.
+3.  Locate and right-click on the contact you wish to delete from the
+    main panel.
+4.  Click on the **Delete** button.
+
+## Adding an Address Book
+
+To add an address book:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book where you
+    want to add the address book.
+3.  Select **New address Book**. A new board will appear.
+4.  Add a name for the address book.
+5.  Click the **CREATE** button.
+
+> ![image](/img/address-book.png){.align-center width="100.0%"}
+
+## Moving a Contact Between Address Books
+
+To move a contact between address books:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, click on the address book that contains the
+    contact you wish to move.
+3.  Right-click on the contact you wish to move.
+4.  Select **Move** from the drop-down menu. A new window appears.
+5.  Select the destination address book.
+6.  Click the **MOVE** button.
+
+## Moving an Address Book
+
+To move an address book:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    move.
+3.  Select **Move** from the drop-down menu. A new window appears.
+4.  Select the destination.
+5.  Click the **MOVE** button.
+
+## Editing an Address Book
+
+To edit an address book:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    edit.
+3.  Select **Edit address book** from the drop-down menu. A new window
+    appears.
+4.  Make the desired changes.
+5.  Click the **EDIT** button.
+
+## Sharing an Address Book
+
+To share an address book:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    edit.
+3.  Select **Edit address book** from the drop-down menu. A new window
+    appears.
+4.  Click on **ADD SHARE** button.
+5.  Insert email addresses you want to share the address book with, and
+    assign them the role.
+6.  Tick the *Send notification about this share* checkbox and add a
+    note for the message.
+7.  Click the **SHARE FOLDER** button.
+
+## Assigning a Color to an Address Book
+
+To assign a color to an address book:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    edit.
+3.  Select **Edit address book** from the drop-down menu. A new window
+    appears.
+4.  Select the desired color from the **Select Color field**.
+5.  Click the **EDIT** button.
+
+## Deleting an Address Book
+
+To delete an address book:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    delete.
+3.  Select **Delete address book** from the drop-down menu.
+4.  Click the **DELETE** button to confirm.
+
+## Creating a Contact Group
+
+Contact groups consist of a collection of email addresses sourced from
+your contacts. They serve as a practical solution, particularly when
+frequently emailing multiple recipients. By creating a group for such
+individuals, you streamline the process, allowing you to insert the
+entire group at once rather than adding each address individually when
+composing emails.
+
+To create a contact group:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  From the top bar, click the **downward arrow** next to the **NEW**
+    button.
+3.  Select the **New Contact group** from the drop-down menu. A new
+    board will appear.
+4.  Insert a name for the contact group in the **Group name** field.
+5.  Insert addresses you wish to add to this group by writing them under
+    the **Address list** section.
+6.  Press the + button to add the address to the group.
+7.  Click the **SAVE** button.
+
+## Using a Contact Group
+
+To use your contact group:
+
+1.  Begin typing its name in the **To** field while composing a new
+    email. As you type, the contact group name will appear as a
+    suggestion.
+2.  Click on the contact group, and it will automatically populate the
+    **To** field with all the addresses included in the contact group.
+
+> ![image](/img/contact-group.png){.align-center width="100.0%"}
+
+## Sharing a Contact List
+
+You can share your address book with your colleagues or external users.
+This allows them to view and access the contacts you have stored in your
+address book. How to Share a Contact Group and open Contacts:
+
+1.  Go to your Contacts section in the app.
+2.  Create or Select a Group.
+3.  To create: click "New Group", add contacts, and assign it to a
+    folder.
+4.  To share an existing group: make sure it's placed in a folder you
+    can share.
+5.  Place Group in a Folder:
+6.  Move the group to a specific folder - or create a new one just for
+    it.
+7.  This allows you to share only what's inside that folder.
+8.  Share the Folder:
+9.  Right-click the folder - "Share".
+10. Choose the users and set their permission level:
+11. Can View
+12. Can Edit
+13. Confirm Shared Content:
+14. The user will only see the contacts and groups inside that folder.
+15. Your personal contacts and other folders remain private.
+
+Filtering Your View
+
+To manage what you see in Contacts:
+
+:   -   Use the View Filter to display:
+    -   Only Contacts
+    -   Only Groups
+    -   Both
+
+This helps you focus on what matters.
+
+## Share a Contact List with Your Colleagues
+
+To find and add your colleagues' contact list:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    share. A new window appears.
+3.  From the Share with field, select Internal Users or Groups.
+4.  Enter the email addresses of your colleagues with whom you wish to
+    share the address book into the **Recipients' e-mail addresses**
+    field.
+5.  Select the role from the **Role** field (read below to know which
+    role to choose).
+6.  Click the **SHARE FOLDER** button.
+
+There are three different roles you can choose in step 5:
+
+-   **Viewer**: Can read the contents of the address book but cannot
+    make changes to the content.
+-   **Manager**: Can view and edit the content of the address book.
+-   **Admin**: Has full control, including viewing, editing, adding,
+    removing, accepting, declining, and administering content.
+
+Your shared address book will be accessible in the **Shared Address
+Books** section.
+
+## Share a Contact List with External Users
+
+If you share an address book with external users, whoever has the link
+to your address book can access it. To share an address book with
+external users:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    share. A new window appears.
+3.  From the Share with field, select Public (view only, no password
+    required).
+4.  Enter the email addresses with whom you wish to share the address
+    book into the **Recipients' e-mail addresses** field.
+5.  Select the role from the **Role** field (read below to know which
+    role to choose).
+6.  Click the **SHARE FOLDER** button.
+
+This action will send an email to external users granting them access to
+your address book.
+
+## Add Colleagues\' Shared Contact Lists
+
+To find and add your colleagues' contact list:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, click the downward arrow next to the
+    **Shared Address Books** section.
+3.  Under the **Shared Address Books** section, click the **FIND
+    SHARES** button. A new window appears.
+4.  Select the contact list shared with you from the list.
+5.  Click the **ADD** button.
+
+Their shared contact list will appear in your **Shared Address Books**
+section.
+
+## Export an Address Book as a CSV File
+
+You can export and store your address book on your computer in CSV
+(comma-separated values) format. To do so:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    export.
+3.  Select **Export csv file** from the drop-down menu. A new window
+    appears.
+4.  Select the destination folder to save the CSV file on your computer.
+5.  Click **Save**.
+
+## Import a CSV File as an Address Book {#csv-import}
+
+You can import the stored address book on your computer in CSV
+(comma-separated values) format to your web client. To do so:
+
+1.  Select the **Contacts** from your left sidebar.
+2.  In the Navigation Panel, right-click on the address book you wish to
+    import data in.
+3.  Select **Import csv file** from the drop-down menu. A new window
+    appears.
+4.  Select the csv file containing the address book information stored
+    on your computer.
+5.  Click **Open**.
+
+The files to be imported must have the following format.
+
+::: {.dropdown open=""}
+Example CSV file
+
+    "company","email","firstName","jobTitle","lastName","middleName","mobilePhone","namePrefix","nickname","workCity","workCountry","workPostalCode","workState","workStreet","workURL"
+    "ACME","j.doe@example.com","john","CEO","doe","","","","Boss",“Vicenza”,“IT”,“36100”,"","","www.example.com"
+    "ACME","m.jane@example.com","mary","CFO","jane","","+39 000000000","","MJ",“Vicenza”,“IT”,“36100”,"","","www.example.com"
+    "ACME","p.sullivan@example.com","Peter","Head of HR","Sullivan","Raymond","","mr","Ray",“Vicenza”,“IT”,“36100”,"","","www.example.com"
+    "ACME","d.smith@example.com","Donald","CTO","Smith",“”,"","","Don",“Vicenza”,“IT”,“36100”,“”,“”,"www.example.com"
+:::
+
+## Configure a CardDav Client
+
+Adding a address book to your favourite CardDAV client is
+straightforward and requires only a few steps.
+
+In this scenario, the user *john.smith@example.com* wants to import in
+Mozilla\'s Thunderbird an address book from the domain
+*mail.example.com*. In the remainder, replace these values with suitable
+ones.
+
+::: card
+Step 1. New Address book
+
+On your client, go to the Calendar and select **New Address Book**,
+providing the **Username** and the **Location**, which has format
+`https://<domain>/dav/username`, so
+*https://mail.example.com/dav/john.smith@example.com*
+
+![image](/img/en/calcardav/new-addressbook.png){.align-center
+width="40.0%"}
+:::
+
+::: card
+Step 2. Insert credentials
+
+Authenticate to by inserting the username and password to access the
+address book.
+
+![image](/img/en/calcardav/credential-addressbook.png){.align-center
+width="40.0%"}
+:::
+
+::: card
+Step 3. Select Address Books
+
+You will be then presented a list, from which to choose the address
+books to import in the client.
+
+![image](/img/en/calcardav/choose-addressbook.png){.align-center
+width="40.0%"}
+:::
+
+::: card
+Other clients
+
+You are now done! The imported address books will show up in the list of
+your client.
+
+![image](/img/en/calcardav/addressbook-client.png){.align-center
+width="40.0%"}
+:::

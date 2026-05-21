@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+.layout {
+  display: flex;
+}
+
+.sidebar {
+  width: 240px;
+  background: #111827;
+  color: white;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.content {
+  padding: 48px;
+}
