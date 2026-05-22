@@ -4,6 +4,7 @@ import fs from "fs"
 import path from "path"
 import matter from "gray-matter"
 import { notFound } from "next/navigation"
+import rehypeRaw from "rehype-raw"
 
 function getDocPath(slug?: string[]) {
   if (!slug || slug.length === 0) return null
@@ -50,7 +51,7 @@ export default async function DocsPage({
         lineHeight: 1.6,
         }}>
 
-        <ReactMarkdown remarkPlugins={[remarkGfm]}>
+        <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw]}>
           {doc.content}
         </ReactMarkdown>
       </article>

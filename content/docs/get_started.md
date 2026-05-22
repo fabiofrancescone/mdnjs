@@ -37,7 +37,9 @@ your browser. To do so, you can simply follow these steps:
     If that happens, follow the additional steps below to complete the
     login process.
 
-    ![image](/img/loginpage.png){.align-center width="100.0%"}
+<p align="center">
+  <img src="/img/loginpage.png" width="70%" />
+</p>
 
 ## Using Two-factor Auth (2FA)
 
@@ -192,7 +194,9 @@ your account for the recovery process.
 
 If you forgot your password, follow these steps:
 
-![image](/img/forgot-password.png){.align-center width="100.0%"}
+<p align="center">
+  <img src="/img/forgot-password.png" width="70%" />
+</p>
 
 1.  Click on the **Forget Password?** Button, from the login page.
 2.  Enter your username.
@@ -235,14 +239,19 @@ the steps to change your password:
 
 6.  Click the **CHANGE PASSWORD** button.
 
-    ![image](/img/change-password.png){.align-center width="100.0%"}
+
+<p align="center">
+  <img src="/img/change-password.png" width="70%" />
+</p>
 
 ## Introduction of Web Client
 
 When you log in to check your emails, the **\|product\| web client
 interface** greets you with the following components:
 
-> ![image](/img/interface.png){.align-center width="100.0%"}
+<p align="center">
+  <img src="/img/interface.png" width="70%" />
+</p>
 
 1.  **Left Sidebar**: This section provides navigation options and quick
     access to various features such as Mails, Calendars, Contacts, etc.
@@ -307,7 +316,10 @@ and **Light mode**. Here is how you can manage them:
 
 -   If your OS theme is light, will match that as well.
 
-    ![image](/img/dark-mode.png){.align-center width="100.0%"}
+
+<p align="center">
+  <img src="/img/dark-mode.png" width="70%" />
+</p>
 
 ## Changing Font Size
 
@@ -330,7 +342,10 @@ Remember, if you prefer automatic resizing based on the device, you can
 leave the checkbox checked. Otherwise, adjust the font size manually
 using the slider.
 
-> ![image](/img/font-size.png){.align-center width="100.0%"}
+<p align="center">
+  <img src="/img/font-size.png" width="70%" />
+</p>
+
 
 ## Changing Your Time Zone
 
@@ -349,7 +364,9 @@ To change your time zone, follow these steps:
 
 4.  Click **SAVE** in the top right corner.
 
-    ![image](/img/time-zone.png){.align-center width="100.0%"}
+<p align="center">
+  <img src="/img/time-zone.png" width="70%" />
+</p>
 
 ## Changing Language
 
@@ -371,8 +388,9 @@ external communications of the company. **Only your system administrator
 can add these accounts and grant you access** to manage them via your
 main account.
 
-> ![image](/img/inbox-multiple-accounts.png){.align-center
-> width="100.0%"}
+<p align="center">
+  <img src="/img/inbox-multiple-accounts.png" width="70%" />
+</p>
 
 So, when you sign into your main account, you will see these two
 additional accounts listed under your main account. To access these
